@@ -1,0 +1,83 @@
+:root {
+    --primary: #1E3A8A;     /* Deep Blue */
+    --secondary: #3B82F6;   /* Bright Blue */
+    --accent: #10B981;      /* Emerald Green */
+    --bg: linear-gradient(135deg, #1E3A8A, #10B981);
+    --card-bg: #ffffff;
+}
+
+body {
+    background: var(--bg);
+    font-family: 'Segoe UI', sans-serif;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(90deg, #1E3A8A, #3B82F6);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+h2, h3 {
+    color: white;
+    font-weight: bold;
+}
+
+.profile-card {
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.profile-card img {
+    border-radius: 50%;
+    border: 4px solid var(--primary);
+    padding: 5px;
+}
+
+.profile-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.custom-btn {
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.custom-btn:hover {
+    background: linear-gradient(45deg, var(--secondary), var(--accent));
+    transform: scale(1.05);
+}
+
+table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+input, select {
+    border-radius: 8px !important;
+}
+
+footer {
+    background: linear-gradient(90deg, #3B82F6, #1E3A8A);
+}
+
+@media (max-width: 768px) {
+    h2 {
+        font-size: 22px;
+    }
+}
